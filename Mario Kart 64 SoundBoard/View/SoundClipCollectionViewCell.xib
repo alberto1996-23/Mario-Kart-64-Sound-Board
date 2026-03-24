@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="SoundClipCollectionViewCell" id="gTV-IL-0wX" customClass="SoundClipCollectionViewCell" customModule="Mario_Kart_64_SoundBoard" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="271" height="298"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="271" height="298"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="lpv-9a-9ZF">
+                        <rect key="frame" x="8" y="8" width="255" height="212.66666666666666"/>
+                        <constraints>
+                            <constraint firstAttribute="width" secondItem="lpv-9a-9ZF" secondAttribute="height" multiplier="271:226" id="SBW-yI-Eqt"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QUf-pE-2sT">
+                        <rect key="frame" x="8" y="228.66666666666666" width="255" height="59.333333333333343"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="QUf-pE-2sT" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="8" id="97r-nt-0in"/>
+                <constraint firstItem="lpv-9a-9ZF" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="8" id="It3-1b-bQU"/>
+                <constraint firstAttribute="bottom" secondItem="QUf-pE-2sT" secondAttribute="bottom" constant="10" id="UUj-U7-8a2"/>
+                <constraint firstAttribute="trailing" secondItem="QUf-pE-2sT" secondAttribute="trailing" constant="8" id="cXv-Gd-iH7"/>
+                <constraint firstItem="QUf-pE-2sT" firstAttribute="top" secondItem="lpv-9a-9ZF" secondAttribute="bottom" constant="8" id="g2A-hl-CLj"/>
+                <constraint firstItem="lpv-9a-9ZF" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="8" id="oSp-lv-3iZ"/>
+                <constraint firstAttribute="trailing" secondItem="lpv-9a-9ZF" secondAttribute="trailing" constant="8" id="otW-wW-qCd"/>
+            </constraints>
+            <size key="customSize" width="327" height="298"/>
+            <connections>
+                <outlet property="imageView" destination="lpv-9a-9ZF" id="dZD-gJ-55x"/>
+                <outlet property="titleLabel" destination="QUf-pE-2sT" id="w2o-Oo-3eB"/>
+            </connections>
+            <point key="canvasLocation" x="333.58778625954199" y="97.887323943661983"/>
+        </collectionViewCell>
+    </objects>
+</document>
